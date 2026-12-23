@@ -1,0 +1,1663 @@
+{
+ "cluster front + shade": {
+  "picture": "cluster-front-shade.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "layers": [
+    {
+     "type": "shade",
+     "side": "bottom",
+     "h": 900,
+     "opacity": 0.75
+    },
+    {
+     "type": "cluster",
+     "x": 540,
+     "y": 1370,
+     "align": "center",
+     "lines": [
+      {
+       "words": [
+        {
+         "t": "the",
+         "at": 0.0
+        },
+        {
+         "t": "first",
+         "at": 0.05
+        }
+       ]
+      },
+      {
+       "role": "key",
+       "size": 196,
+       "words": [
+        {
+         "t": "3",
+         "at": 0.1
+        },
+        {
+         "t": "seconds",
+         "at": 0.15
+        }
+       ]
+      },
+      {
+       "words": [
+        {
+         "t": "decide",
+         "at": 0.2
+        }
+       ],
+       "dx": 120
+      }
+     ]
+    }
+   ]
+  },
+  "kind": "over",
+  "title": "Big number or word block",
+  "when": "a number or key phrase is said",
+  "avoid": "covering the face",
+  "seconds": [
+   1,
+   2.5
+  ],
+  "from": "engine"
+ },
+ "cluster behind head": {
+  "picture": "cluster-behind-head.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "layers": [
+    {
+     "type": "cluster",
+     "z": "back",
+     "x": 540,
+     "y": 330,
+     "align": "center",
+     "shadow": 0.25,
+     "lines": [
+      {
+       "words": [
+        {
+         "t": "one",
+         "at": 0.0
+        },
+        {
+         "t": "clear",
+         "at": 0.05
+        }
+       ],
+       "size": 80,
+       "dx": -150
+      },
+      {
+       "role": "key",
+       "size": 250,
+       "words": [
+        {
+         "t": "IDEA",
+         "at": 0.0
+        }
+       ],
+       "sweep": true
+      }
+     ]
+    }
+   ],
+   "treat": [
+    {
+     "t": 0,
+     "dim": 0.25
+    }
+   ]
+  },
+  "kind": "over",
+  "title": "Huge word behind the speaker",
+  "when": "the hook or the one word that matters",
+  "avoid": "no space above the head",
+  "seconds": [
+   1,
+   2.5
+  ],
+  "from": "engine"
+ },
+ "window dark": {
+  "picture": "window-dark.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "layers": [
+    {
+     "type": "window",
+     "x": 540,
+     "y": 1250,
+     "look": "dark",
+     "title": "takes.list",
+     "rows": [
+      {
+       "t": "Take 01",
+       "icon": "mic",
+       "at": 0.1
+      },
+      {
+       "t": "Take 02",
+       "icon": "mic",
+       "at": 0.2,
+       "hi": true
+      },
+      {
+       "t": "Take 03",
+       "icon": "mic",
+       "at": 0.3
+      }
+     ]
+    }
+   ],
+   "treat": [
+    {
+     "t": 0,
+     "blur": 1,
+     "dim": 0.3
+    }
+   ]
+  },
+  "kind": "over",
+  "title": "App window with rows",
+  "when": "software, data, a to-do list",
+  "avoid": "pretending it is a real app",
+  "seconds": [
+   1.5,
+   3.5
+  ],
+  "from": "engine"
+ },
+ "end card": {
+  "picture": "end-card.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "layers": [
+    {
+     "type": "endcard",
+     "icon": "headphones",
+     "lines": [
+      {
+       "t": "Less"
+      },
+      {
+       "t": "noise"
+      }
+     ],
+     "action": "Say it first"
+    }
+   ]
+  },
+  "kind": "full",
+  "title": "End card",
+  "when": "last 1.5-3 s with one action",
+  "avoid": "two actions",
+  "seconds": [
+   1.5,
+   3
+  ],
+  "from": "engine"
+ },
+ "end card clear": {
+  "picture": "end-card-clear.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "layers": [
+    {
+     "type": "endcard",
+     "clear": true,
+     "justify": "flex-end",
+     "pb": 460,
+     "lines": [
+      {
+       "t": "Follow the story",
+       "size": 96
+      }
+     ],
+     "action": "@yourname"
+    },
+    {
+     "type": "shade",
+     "side": "full",
+     "opacity": 0.55,
+     "z": "front"
+    }
+   ],
+   "treat": [
+    {
+     "t": 0,
+     "blur": 1
+    }
+   ]
+  },
+  "kind": "over",
+  "title": "End line over the speaker",
+  "when": "the speaker says the call to action",
+  "avoid": "covering the face",
+  "seconds": [
+   1.5,
+   3
+  ],
+  "from": "engine"
+ },
+ "captions line": {
+  "picture": "captions-line.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "caption": [
+    {
+     "w": "start",
+     "at": 0,
+     "end": 1,
+     "key": false
+    },
+    {
+     "w": "with",
+     "at": 0,
+     "end": 1,
+     "key": false
+    },
+    {
+     "w": "the",
+     "at": 0,
+     "end": 1,
+     "key": true
+    },
+    {
+     "w": "point",
+     "at": 0,
+     "end": 1,
+     "key": false
+    }
+   ],
+   "style": {
+    "mode": "line",
+    "y": 1330
+   }
+  }
+ },
+ "captions single": {
+  "picture": "captions-single.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "caption": [
+    {
+     "w": "start",
+     "at": 0,
+     "end": 1,
+     "key": false
+    },
+    {
+     "w": "with",
+     "at": 0,
+     "end": 1,
+     "key": false
+    },
+    {
+     "w": "the",
+     "at": 0,
+     "end": 1,
+     "key": true
+    },
+    {
+     "w": "point",
+     "at": 0,
+     "end": 1,
+     "key": false
+    }
+   ],
+   "style": {
+    "mode": "single",
+    "y": 1330
+   }
+  }
+ },
+ "captions stack": {
+  "picture": "captions-stack.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "caption": [
+    {
+     "w": "start",
+     "at": 0,
+     "end": 1,
+     "key": false
+    },
+    {
+     "w": "with",
+     "at": 0,
+     "end": 1,
+     "key": false
+    },
+    {
+     "w": "the",
+     "at": 0,
+     "end": 1,
+     "key": true
+    },
+    {
+     "w": "point",
+     "at": 0,
+     "end": 1,
+     "key": true
+    }
+   ],
+   "style": {
+    "mode": "stack",
+    "y": 1330
+   }
+  }
+ },
+ "captions pill": {
+  "picture": "captions-pill.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "caption": [
+    {
+     "w": "start",
+     "at": 0,
+     "end": 1,
+     "key": false
+    },
+    {
+     "w": "with",
+     "at": 0,
+     "end": 1,
+     "key": false
+    },
+    {
+     "w": "the",
+     "at": 0,
+     "end": 1,
+     "key": true
+    },
+    {
+     "w": "point",
+     "at": 0,
+     "end": 1,
+     "key": false
+    }
+   ],
+   "style": {
+    "mode": "pill",
+    "y": 1330
+   }
+  }
+ },
+ "captions plain": {
+  "picture": "captions-plain.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "caption": [
+    {
+     "w": "start",
+     "at": 0,
+     "end": 1,
+     "key": false
+    },
+    {
+     "w": "with",
+     "at": 0,
+     "end": 1,
+     "key": false
+    },
+    {
+     "w": "the",
+     "at": 0,
+     "end": 1,
+     "key": true
+    },
+    {
+     "w": "point",
+     "at": 0,
+     "end": 1,
+     "key": false
+    }
+   ],
+   "style": {
+    "mode": "plain",
+    "y": 1330
+   }
+  }
+ },
+ "captions box": {
+  "picture": "captions-box.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "caption": [
+    {
+     "w": "start",
+     "at": 0,
+     "end": 1,
+     "key": false
+    },
+    {
+     "w": "with",
+     "at": 0,
+     "end": 1,
+     "key": false
+    },
+    {
+     "w": "the",
+     "at": 0,
+     "end": 1,
+     "key": true
+    },
+    {
+     "w": "point",
+     "at": 0,
+     "end": 1,
+     "key": false
+    }
+   ],
+   "style": {
+    "mode": "box",
+    "y": 1330
+   }
+  }
+ },
+ "captions serif": {
+  "picture": "captions-serif.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "caption": [
+    {
+     "w": "start",
+     "at": 0,
+     "end": 1,
+     "key": false
+    },
+    {
+     "w": "with",
+     "at": 0,
+     "end": 1,
+     "key": false
+    },
+    {
+     "w": "the",
+     "at": 0,
+     "end": 1,
+     "key": true
+    },
+    {
+     "w": "point",
+     "at": 0,
+     "end": 1,
+     "key": false
+    }
+   ],
+   "style": {
+    "mode": "serif",
+    "y": 1330,
+    "font": "DM Serif Display",
+    "weight": 400
+   }
+  }
+ },
+ "captions hindi": {
+  "picture": "captions-hindi.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "caption": [
+    {
+     "w": "पहली",
+     "at": 0,
+     "end": 1,
+     "key": false
+    },
+    {
+     "w": "line",
+     "at": 0,
+     "end": 1,
+     "key": false
+    },
+    {
+     "w": "सबसे",
+     "at": 0,
+     "end": 1,
+     "key": false
+    },
+    {
+     "w": "ज़रूरी",
+     "at": 0,
+     "end": 1,
+     "key": true
+    },
+    {
+     "w": "है",
+     "at": 0,
+     "end": 1,
+     "key": false
+    }
+   ],
+   "style": {
+    "mode": "stack",
+    "y": 1330
+   }
+  }
+ },
+ "footage as card": {
+  "picture": "footage-as-card.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "layers": [
+    {
+     "type": "cluster",
+     "x": 90,
+     "y": 330,
+     "lines": [
+      {
+       "words": [
+        {
+         "t": "clean",
+         "at": 0.0
+        },
+        {
+         "t": "cuts",
+         "at": 0.05
+        }
+       ],
+       "size": 90
+      },
+      {
+       "role": "key",
+       "words": [
+        {
+         "t": "big",
+         "at": 0.0
+        },
+        {
+         "t": "words",
+         "at": 0.05
+        }
+       ],
+       "size": 130
+      }
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "scale": 1.05,
+     "fy": 0.35
+    }
+   ],
+   "layout": [
+    {
+     "t": 0,
+     "x": 90,
+     "y": 560,
+     "w": 900,
+     "h": 1130,
+     "r": 44,
+     "border": 0
+    }
+   ]
+  },
+  "kind": "over",
+  "title": "Speaker becomes a card",
+  "when": "text needs the space, change of rhythm",
+  "avoid": "more than 3 times",
+  "seconds": [
+   1.5,
+   3
+  ],
+  "from": "engine"
+ },
+ "cut-out on paper": {
+  "picture": "cut-out-on-paper.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "treat": [
+    {
+     "t": 0,
+     "cutout": 1
+    }
+   ]
+  },
+  "kind": "over",
+  "title": "Speaker cut out on a plain colour",
+  "when": "a statement or a quote by the speaker",
+  "avoid": "hair with a poor cut-out",
+  "seconds": [
+   1,
+   2.5
+  ],
+  "from": "engine"
+ },
+ "transition flash": {
+  "picture": "transition-flash.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "trans": {
+    "type": "flash",
+    "dur": 0.3,
+    "off": 0.03
+   }
+  }
+ },
+ "transition invert": {
+  "picture": "transition-invert.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "trans": {
+    "type": "invert",
+    "dur": 0.1,
+    "off": 0.0
+   }
+  }
+ },
+ "transition leak": {
+  "picture": "transition-leak.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "trans": {
+    "type": "leak",
+    "dur": 0.8
+   }
+  }
+ },
+ "transition whip": {
+  "picture": "transition-whip.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "trans": {
+    "type": "whip",
+    "dur": 0.36,
+    "off": -0.06
+   }
+  }
+ },
+ "transition zoomblur": {
+  "picture": "transition-zoomblur.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "trans": {
+    "type": "zoomblur",
+    "dur": 0.36,
+    "off": -0.05
+   }
+  }
+ },
+ "transition defocus": {
+  "picture": "transition-defocus.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "trans": {
+    "type": "defocus",
+    "dur": 0.4,
+    "off": -0.03
+   }
+  }
+ },
+ "transition tilt": {
+  "picture": "transition-tilt.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "trans": {
+    "type": "tilt",
+    "dur": 0.5,
+    "off": -0.05
+   }
+  }
+ },
+ "transition wipe": {
+  "picture": "transition-wipe.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "trans": {
+    "type": "wipe",
+    "dur": 0.6,
+    "off": 0.05
+   }
+  }
+ },
+ "transition flythrough": {
+  "picture": "transition-flythrough.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "trans": {
+    "type": "flythrough",
+    "dur": 0.4,
+    "source": "main",
+    "t": 8.0
+   }
+  }
+ },
+ "transition bars": {
+  "picture": "transition-bars.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "trans": {
+    "type": "bars",
+    "dur": 0.6
+   }
+  }
+ },
+ "transition shake": {
+  "picture": "transition-shake.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "trans": {
+    "type": "shake",
+    "dur": 0.4
+   }
+  }
+ },
+ "stage paper: ink + text": {
+  "picture": "stage-paper-ink-text.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "layers": [
+    {
+     "type": "stage",
+     "look": "paper",
+     "items": [
+      {
+       "type": "ink",
+       "x": 540,
+       "y": 1960,
+       "w": 880,
+       "img": "img/ink.png",
+       "halo": "accent"
+      },
+      {
+       "type": "cluster",
+       "x": 540,
+       "y": 330,
+       "align": "center",
+       "lines": [
+        {
+         "words": [
+          {
+           "t": "start",
+           "at": 0.0
+          },
+          {
+           "t": "with",
+           "at": 0.05
+          },
+          {
+           "t": "one",
+           "at": 0.1
+          }
+         ],
+         "size": 84
+        },
+        {
+         "role": "key",
+         "size": 230,
+         "color": "accent",
+         "words": [
+          {
+           "t": "idea",
+           "at": 0.1
+          }
+         ],
+         "font": "Instrument Serif",
+         "italic": true,
+         "weight": 400
+        }
+       ]
+      }
+     ],
+     "theme": {
+      "accent": "#1238E6"
+     }
+    }
+   ]
+  },
+  "kind": "full",
+  "title": "Ink figure on paper",
+  "when": "a person, role or feeling is described",
+  "avoid": "no clean photo of the person or thing",
+  "seconds": [
+   1.5,
+   3
+  ],
+  "from": "GUIDE-B 7"
+ },
+ "stage paper: line + words": {
+  "picture": "stage-paper-line-words.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "layers": [
+    {
+     "type": "stage",
+     "look": "paper",
+     "items": [
+      {
+       "type": "path",
+       "id": "p",
+       "pts": [
+        [
+         540,
+         -200
+        ],
+        [
+         540,
+         700
+        ]
+       ],
+       "w": 26,
+       "draw": [
+        0,
+        0.3
+       ]
+      },
+      {
+       "type": "cluster",
+       "x": 540,
+       "y": 960,
+       "align": "center",
+       "lines": [
+        {
+         "role": "key",
+         "size": 210,
+         "color": "text",
+         "words": [
+          {
+           "t": "the",
+           "at": 0.2
+          },
+          {
+           "t": "next",
+           "at": 0.25
+          }
+         ]
+        },
+        {
+         "role": "key",
+         "size": 230,
+         "color": "accent",
+         "words": [
+          {
+           "t": "project",
+           "at": 0.3
+          }
+         ],
+         "font": "Instrument Serif",
+         "italic": true,
+         "weight": 400
+        }
+       ]
+      },
+      {
+       "type": "path",
+       "pts": [
+        [
+         540,
+         1230
+        ],
+        [
+         540,
+         2200
+        ]
+       ],
+       "w": 26,
+       "draw": [
+        0.4,
+        0.8
+       ]
+      }
+     ],
+     "theme": {
+      "accent": "#1238E6"
+     },
+     "camera": [
+      {
+       "t": 0,
+       "y": 700
+      },
+      {
+       "t": 0.6,
+       "y": 960,
+       "ease": "inOut"
+      }
+     ]
+    }
+   ]
+  },
+  "kind": "full",
+  "title": "Line leads to the words",
+  "when": "hook or turning point: 'the next step', 'but here is the problem'",
+  "avoid": "more than 5 words",
+  "seconds": [
+   1.2,
+   2.5
+  ],
+  "from": "GUIDE-B 4"
+ },
+ "stage chalk: graph": {
+  "picture": "stage-chalk-graph.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "layers": [
+    {
+     "type": "stage",
+     "look": "chalk",
+     "items": [
+      {
+       "type": "graph",
+       "x": 110,
+       "y": 520,
+       "w": 860,
+       "h": 900,
+       "points": [
+        [
+         0,
+         0.05,
+         0
+        ],
+        [
+         0.3,
+         0.2,
+         0.2
+        ],
+        [
+         0.6,
+         0.5,
+         0.4
+        ],
+        [
+         1,
+         0.92,
+         0.7
+        ]
+       ],
+       "marks": [
+        {
+         "i": 3,
+         "t": "today",
+         "dx": -60
+        }
+       ],
+       "xlabel": "years"
+      }
+     ],
+     "theme": {
+      "accent": "#2F6BFF"
+     }
+    }
+   ]
+  },
+  "kind": "full",
+  "title": "Glowing growth line",
+  "when": "something rises, falls, gets better step by step",
+  "avoid": "real numbers that nobody said: use it without values",
+  "seconds": [
+   2,
+   4
+  ],
+  "from": "GUIDE-B 10"
+ },
+ "stage cloth: quote": {
+  "picture": "stage-cloth-quote.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "layers": [
+    {
+     "type": "stage",
+     "look": "cloth",
+     "items": [
+      {
+       "type": "quote",
+       "x": 540,
+       "y": 930,
+       "w": 820,
+       "h": 420
+      },
+      {
+       "type": "cluster",
+       "x": 540,
+       "y": 940,
+       "align": "center",
+       "lines": [
+        {
+         "words": [
+          {
+           "t": "good",
+           "at": 0.0
+          },
+          {
+           "t": "editing",
+           "at": 0.05
+          }
+         ],
+         "size": 92
+        },
+        {
+         "words": [
+          {
+           "t": "is",
+           "at": 0.1
+          },
+          {
+           "t": "less",
+           "at": 0.15
+          },
+          {
+           "t": "noise",
+           "at": 0.2
+          }
+         ],
+         "size": 150,
+         "color": "text",
+         "font": "Instrument Serif",
+         "italic": true,
+         "weight": 400
+        },
+        {
+         "words": [
+          {
+           "t": "not",
+           "at": 0.2
+          },
+          {
+           "t": "more",
+           "at": 0.25
+          },
+          {
+           "t": "effects",
+           "at": 0.3
+          }
+         ],
+         "size": 92
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "kind": "full",
+  "title": "Quote on blue",
+  "when": "a sentence worth remembering, or somebody's words",
+  "avoid": "more than once per video",
+  "seconds": [
+   2,
+   3.5
+  ],
+  "from": "GUIDE-B 6"
+ },
+ "stage chalk: spiral + dots ink": {
+  "picture": "stage-chalk-spiral-dots-ink.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "layers": [
+    {
+     "type": "stage",
+     "look": "chalk",
+     "items": [
+      {
+       "type": "spiral",
+       "x": 540,
+       "y": 900,
+       "r": 430,
+       "draw": [
+        0,
+        0.7
+       ],
+       "color": "accent"
+      },
+      {
+       "type": "cluster",
+       "x": 540,
+       "y": 1500,
+       "align": "center",
+       "lines": [
+        {
+         "words": [
+          {
+           "t": "round",
+           "at": 0.0
+          },
+          {
+           "t": "and",
+           "at": 0.05
+          },
+          {
+           "t": "round",
+           "at": 0.1
+          }
+         ],
+         "size": 100,
+         "font": "Instrument Serif",
+         "italic": true,
+         "weight": 400
+        }
+       ]
+      }
+     ],
+     "theme": {
+      "accent": "#2F6BFF"
+     }
+    }
+   ]
+  },
+  "kind": "full",
+  "title": "Spiral that draws itself",
+  "when": "confusion, overthinking, a habit loop",
+  "avoid": "happy points",
+  "seconds": [
+   1.2,
+   2.5
+  ],
+  "from": "GUIDE-B 7"
+ },
+ "stage photo (painting look)": {
+  "picture": "stage-photo-painting-look.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "layers": [
+    {
+     "type": "stage",
+     "look": "paper",
+     "items": [
+      {
+       "type": "cluster",
+       "x": 540,
+       "y": 520,
+       "align": "center",
+       "lines": [
+        {
+         "words": [
+          {
+           "t": "a",
+           "at": 0.0
+          },
+          {
+           "t": "place",
+           "at": 0.05
+          },
+          {
+           "t": "for",
+           "at": 0.1
+          }
+         ],
+         "size": 90
+        },
+        {
+         "role": "key",
+         "size": 210,
+         "color": "text",
+         "words": [
+          {
+           "t": "stories",
+           "at": 0.1
+          }
+         ],
+         "font": "Instrument Serif",
+         "italic": true,
+         "weight": 400
+        }
+       ]
+      }
+     ],
+     "img": "img/photo.jpg",
+     "fx": 0.4,
+     "pan": [
+      160,
+      0
+     ]
+    }
+   ]
+  },
+  "kind": "full",
+  "title": "Painting or photo with text",
+  "when": "a mood, a place, history, a big idea",
+  "avoid": "pictures without a stated licence",
+  "seconds": [
+   1.5,
+   3
+  ],
+  "from": "GUIDE-B 2+3"
+ },
+ "stage paper: photo print": {
+  "picture": "stage-paper-photo-print.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "layers": [
+    {
+     "type": "stage",
+     "look": "paper",
+     "items": [
+      {
+       "type": "photo",
+       "x": 540,
+       "y": 1010,
+       "w": 640,
+       "h": 760,
+       "img": "img/photo.jpg",
+       "fx": 0.42,
+       "edge": "torn",
+       "tape": true,
+       "tone": "old"
+      },
+      {
+       "type": "cluster",
+       "x": 540,
+       "y": 470,
+       "align": "center",
+       "lines": [
+        {
+         "role": "key",
+         "size": 150,
+         "color": "accent",
+         "words": [
+          {
+           "t": "the",
+           "at": 0.0
+          },
+          {
+           "t": "story",
+           "at": 0.05
+          }
+         ],
+         "font": "Instrument Serif",
+         "italic": true,
+         "weight": 400
+        }
+       ]
+      }
+     ],
+     "theme": {
+      "accent": "#1238E6"
+     }
+    }
+   ]
+  },
+  "kind": "full",
+  "title": "Printed photo with title",
+  "when": "a real object, place, document or product is named",
+  "avoid": "low-quality pictures",
+  "seconds": [
+   1.2,
+   2.5
+  ],
+  "from": "GUIDE-B 9"
+ },
+ "stage sky: halo + ink": {
+  "picture": "stage-sky-halo-ink.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "layers": [
+    {
+     "type": "stage",
+     "look": "sky",
+     "items": [
+      {
+       "type": "halo",
+       "x": 600,
+       "y": 820,
+       "r": 330,
+       "labels": [
+        {
+         "t": "calm"
+        },
+        {
+         "t": "clear",
+         "at": 0.5
+        }
+       ]
+      },
+      {
+       "type": "ink",
+       "x": 600,
+       "y": 1760,
+       "w": 900,
+       "img": "img/inkdots.png"
+      }
+     ]
+    }
+   ]
+  },
+  "kind": "full",
+  "title": "Figure with a circle of ideas",
+  "when": "one person or thing with 2-5 properties named one after another",
+  "avoid": "labels nobody says",
+  "seconds": [
+   2,
+   4
+  ],
+  "from": "GUIDE-B 7"
+ },
+ "stage cloth: zigzag line": {
+  "picture": "stage-cloth-zigzag-line.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "layers": [
+    {
+     "type": "stage",
+     "look": "cloth",
+     "items": [
+      {
+       "type": "path",
+       "id": "z",
+       "pts": [
+        [
+         140,
+         300
+        ],
+        [
+         860,
+         640
+        ],
+        [
+         240,
+         1000
+        ],
+        [
+         860,
+         1360
+        ],
+        [
+         500,
+         1700
+        ]
+       ],
+       "w": 14,
+       "color": "#fff",
+       "draw": [
+        0,
+        0.7
+       ],
+       "tip": "dot",
+       "glow": 12
+      },
+      {
+       "type": "cluster",
+       "x": 330,
+       "y": 640,
+       "align": "center",
+       "lines": [
+        {
+         "words": [
+          {
+           "t": "record",
+           "at": 0.15
+          }
+         ],
+         "size": 96,
+         "font": "Instrument Serif",
+         "italic": true,
+         "weight": 400
+        }
+       ]
+      },
+      {
+       "type": "cluster",
+       "x": 760,
+       "y": 1000,
+       "align": "center",
+       "lines": [
+        {
+         "words": [
+          {
+           "t": "share",
+           "at": 0.3
+          }
+         ],
+         "size": 96,
+         "font": "Instrument Serif",
+         "italic": true,
+         "weight": 400
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "kind": "full",
+  "title": "Path with stops",
+  "when": "a process or journey with 2-5 stops",
+  "avoid": "a single point",
+  "seconds": [
+   2.5,
+   5
+  ],
+  "from": "GUIDE-B 5"
+ },
+ "surface on b-roll": {
+  "picture": "surface-on-b-roll.jpg",
+  "moments_s": [
+   0.04,
+   0.16,
+   0.34,
+   0.62,
+   1.08
+  ],
+  "settings": {
+   "layers": [
+    {
+     "type": "surface"
+    }
+   ]
+  },
+  "kind": "full",
+  "title": "Stock clip with paper texture",
+  "when": "any b-roll or stock clip: it looks shot for this video",
+  "avoid": "showing a product that must stay crisp",
+  "seconds": [
+   1,
+   3
+  ],
+  "from": "GUIDE-B 2"
+ }
+}

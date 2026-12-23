@@ -1,0 +1,21 @@
+"""Checks of the rules the engine enforces: five directions, a real look at the references, no edit without approval. No rendering. python validation/rules_test.py"""
+import json, re, shutil, subprocess, sys
+from pathlib import Path
+H = Path(__file__).resolve().parents[1]; R = []; ok = lambda n, c, v="": R.append(dict(test=n, result="PASS" if c else "FAIL", detail=str(v)[:300]))
+# --- behaviour of the command line rules, on a throw-away project
+sys.path.insert(0, str(H / "scripts/pse")); T = H / "projects/zz-rule-test"; shutil.rmtree(T, ignore_errors=True); T.mkdir(parents=True); (T / "project.json").write_text(json.dumps(dict(id="zz-rule-test", source="x.mp4", sha256="AAA", status="inspected")), "utf-8")
+def pse(*a): r = subprocess.run([sys.executable, str(H / "scripts/pse/pse.py"), *map(str, a)], capture_output=True, text=True, encoding="utf-8"); return r.returncode, r.stdout + r.stderr
+import pse as C
+import look as LK; ok("reference times are read correctly", LK.cites("REF-002 0:00.8, REF-004@1:04.5") == [("REF-002", .8), ("REF-004", 64.5)])
+F = ["line-led", "chalk-led", "figure-led", "quote-led", "photo-led"]; mk = lambda i: {**{f: f"{f} {i}" for f in C.FIELDS}, "name": f"Style {i}", "family": F[i % 5], "references": "REF-001 0:02.0"}
+def styles(L): (T / "s.json").write_text(json.dumps(dict(styles=L, recommendation="1")), "utf-8"); return pse("styles", T, T / "s.json")
+c, o = styles([mk(i) for i in range(5)]); ok("a reference nobody looked at is refused", c != 0 and "not looked at REF-001" in o); c, o = pse("look", T, "REF-001@2.0"); ok("look shows reference frames", c == 0 and "look_1.jpg" in o, o.strip()[-90:])
+c, o = styles([mk(i) for i in range(4)]); ok("four styles refused", c != 0 and "exactly 5" in o, o.strip()[-120:]); c, o = styles([mk(i) for i in range(6)]); ok("six styles refused", c != 0 and "exactly 5" in o); L = [mk(i) for i in range(5)]; L[3]["family"] = L[0]["family"]; c, o = styles(L); ok("look-alike styles refused", c != 0 and "not distinct" in o)
+L = [mk(i) for i in range(5)]; L[1].pop("music"); c, o = styles(L); ok("missing field refused", c != 0 and "missing music" in o); L = [mk(i) for i in range(5)]; L[2]["references"] = "REF-099 0:01"; c, o = styles(L); ok("unknown reference refused", c != 0 and "unknown REF-099" in o); L[2]["references"] = "REF-004"; c, o = styles(L); ok("reference without time refused", c != 0 and "timestamp" in o)
+TL = dict(schema="pse-timeline/1", project=dict(id="zz-rule-test", fps=30, width=1080, height=1920, duration=2), sources=dict(a=dict(file="x.mp4")), video=[dict(id="v", source="a", **{"in": 0}, out=2, at=0)], layers=[], transitions=[], audio={}); (T / "timeline.json").write_text(json.dumps(TL), "utf-8")
+c, o = pse("check", T); ok("no edit without approval", c != 0 and "No approved style" in o, o.strip()[:120]); c, o = pse("render", T); ok("render blocked without approval", c != 0 and "No approved style" in o)
+TL["demo"] = True; (T / "timeline.json").write_text(json.dumps(TL), "utf-8"); c, o = pse("check", T); ok("demo flag cannot skip the approval in a user project", c != 0 and "No approved style" in o)
+c, o = styles([mk(i) for i in range(5)]); ok("five good styles accepted", c == 0, o.strip()[-90:]); ok("saved page ends with the question", (T / "styles.md").read_text("utf-8").strip().endswith("combine elements from multiple styles."))
+c, o = pse("approve", T, "--choice", "2", "--words", "Style 2 captions with Style 5 sound", "--mix", "captions=2,sound=5"); a = json.loads((T / "approval.json").read_text("utf-8")); ok("mixed choice stored with the user's words", c == 0 and a["mix"] == {"captions": 2, "sound": 5}, a["user_words"]); c, o = pse("check", T); ok("edit allowed after approval", c == 0, o.strip()[-60:])
+J = json.loads((T / "project.json").read_text("utf-8")); J["sha256"] = "BBB"; (T / "project.json").write_text(json.dumps(J), "utf-8"); c, o = pse("check", T); ok("approval does not carry to other footage", c != 0 and "not approved for this project and footage" in o); c, o = pse("approve", T, "--choice", "7", "--words", "x"); ok("choice outside 1-5 refused", c != 0); shutil.rmtree(T)
+json.dump(R, open(H / "validation/rules_test.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False); [print(r["result"], "|", r["test"], "|", r["detail"]) for r in R]; print(sum(r["result"] == "PASS" for r in R), "of", len(R))

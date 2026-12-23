@@ -1,0 +1,13 @@
+name: Problem
+description: Something does not work or looks wrong
+body:
+  - type: markdown
+    attributes: {value: "Please remove private paths and names before you send this."}
+  - type: textarea
+    attributes: {label: What did you write to Claude and what happened?}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Output of setup_studio.py, render: text}
+    validations: {required: true}
+  - type: input
+    attributes: {label: Windows version and graphics card}

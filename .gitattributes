@@ -1,0 +1,6 @@
+# files stay byte for byte the same, so that everybody runs the same engine
+* -text
+*.jpg binary
+*.png binary
+*.mp4 binary
+*.ttf binary

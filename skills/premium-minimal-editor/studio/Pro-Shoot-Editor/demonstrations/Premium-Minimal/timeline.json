@@ -1,0 +1,1194 @@
+{
+ "schema": "pse-timeline/1",
+ "demo": true,
+ "project": {
+  "id": "example-premium-minimal",
+  "title": "Premium Minimal example",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "duration": 22.16,
+  "style": "premium-minimal"
+ },
+ "theme": {
+  "ink": "#0F1013",
+  "paper": "#F3F2F0",
+  "text": "#FFFFFF",
+  "accent": "#1F4FFF",
+  "accent2": "#1F4FFF",
+  "fontMain": "Inter Tight",
+  "fontKey": "Inter Tight",
+  "weightMain": 700,
+  "weightKey": 800,
+  "tracking": -0.045
+ },
+ "plate": {
+  "type": "dots",
+  "color": "ink"
+ },
+ "sources": {
+  "main": {
+   "file": "raw.mp4",
+   "words": "words.json",
+   "licence": "own drawing and synthetic voice, MIT",
+   "credit": "Original presenter drawn for this project",
+   "background_blur": 20,
+   "face": [
+    0.348,
+    0.278,
+    0.302,
+    0.217
+   ],
+   "colour": {
+    "correction": {
+     "temp": -0.6968812817883183,
+     "tint": 1.1744368929922047,
+     "black_in": 15.63720703125,
+     "white_in": 94.03076171875,
+     "face_L": 65.643310546875
+    },
+    "look": "natural",
+    "adjust": {},
+    "sharpen": 0.1,
+    "bloom": 0.05
+   }
+  }
+ },
+ "assets": [
+  {
+   "file": "img/ink.png",
+   "licence": "own (made from a frame of the raw clip)",
+   "as": "img/ink.png"
+  }
+ ],
+ "video": [
+  {
+   "id": "s0",
+   "source": "main",
+   "in": 0.46,
+   "out": 3.28,
+   "at": 0.0,
+   "camera": [
+    {
+     "t": 0,
+     "scale": 1.0,
+     "fx": 0.5,
+     "fy": 0.5
+    }
+   ],
+   "push": 1.0,
+   "treat": [
+    {
+     "t": 0,
+     "dim": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "source": "main",
+   "in": 3.73,
+   "out": 5.95,
+   "at": 2.82,
+   "camera": [
+    {
+     "t": 0,
+     "scale": 1.14,
+     "fx": 0.5,
+     "fy": 0.4
+    }
+   ],
+   "push": 1.0,
+   "treat": [
+    {
+     "t": 0,
+     "dim": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "source": "main",
+   "in": 6.94,
+   "out": 10.48,
+   "at": 5.04,
+   "camera": [
+    {
+     "t": 0,
+     "scale": 1.0,
+     "fx": 0.5,
+     "fy": 0.5
+    }
+   ],
+   "push": 1.0
+  },
+  {
+   "id": "s3",
+   "source": "main",
+   "in": 10.83,
+   "out": 12.33,
+   "at": 8.58,
+   "camera": [
+    {
+     "t": 0,
+     "scale": 1.14,
+     "fx": 0.5,
+     "fy": 0.4
+    }
+   ],
+   "push": 1.0,
+   "treat": [
+    {
+     "t": 0,
+     "dim": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "source": "main",
+   "in": 13.09,
+   "out": 14.65,
+   "at": 10.08,
+   "camera": [
+    {
+     "t": 0,
+     "scale": 1.0,
+     "fx": 0.5,
+     "fy": 0.5
+    },
+    {
+     "t": 0.85,
+     "scale": 1.0,
+     "fx": 0.5,
+     "fy": 0.5
+    },
+    {
+     "t": 1.15,
+     "ease": "expoOut",
+     "scale": 1.14,
+     "fx": 0.5,
+     "fy": 0.4
+    }
+   ],
+   "push": 1.0
+  },
+  {
+   "id": "s5",
+   "source": "main",
+   "in": 15.58,
+   "out": 21.66,
+   "at": 11.64,
+   "camera": [
+    {
+     "t": 0,
+     "scale": 1.14,
+     "fx": 0.5,
+     "fy": 0.4
+    }
+   ],
+   "push": 1.0
+  },
+  {
+   "id": "s6",
+   "source": "main",
+   "in": 22.69,
+   "out": 24.91,
+   "at": 17.72,
+   "camera": [
+    {
+     "t": 0,
+     "scale": 1.0,
+     "fx": 0.5,
+     "fy": 0.5
+    }
+   ],
+   "push": 1.0,
+   "treat": [
+    {
+     "t": 0,
+     "dim": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "source": "main",
+   "in": 25.33,
+   "out": 27.55,
+   "at": 19.94,
+   "camera": [
+    {
+     "t": 0,
+     "scale": 1.14,
+     "fx": 0.5,
+     "fy": 0.4
+    }
+   ],
+   "push": 1.0
+  }
+ ],
+ "layers": [
+  {
+   "id": "perfect",
+   "type": "cluster",
+   "at": 0,
+   "dur": 2.82,
+   "purpose": "The wrong goal, already on screen in the first frame",
+   "from": "engine: cluster behind head",
+   "z": "back",
+   "x": 540,
+   "y": 235,
+   "align": "center",
+   "shadow": 0.3,
+   "lines": [
+    {
+     "size": 92,
+     "words": [
+      {
+       "t": "Nobody",
+       "at": 0
+      },
+      {
+       "t": "stops",
+       "at": 0
+      }
+     ],
+     "enter": {
+      "type": "none"
+     }
+    },
+    {
+     "role": "key",
+     "size": 270,
+     "color": "text",
+     "words": [
+      {
+       "t": "perfect",
+       "at": 1.73
+      }
+     ],
+     "font": "Instrument Serif",
+     "italic": true,
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "id": "clear",
+   "type": "cluster",
+   "at": 3.25,
+   "dur": 1.79,
+   "purpose": "The right goal, same place",
+   "from": "engine: cluster behind head",
+   "z": "back",
+   "x": 540,
+   "y": 235,
+   "align": "center",
+   "shadow": 0.3,
+   "lines": [
+    {
+     "size": 92,
+     "words": [
+      {
+       "t": "They",
+       "at": 0
+      },
+      {
+       "t": "stop",
+       "at": 0
+      }
+     ]
+    },
+    {
+     "role": "key",
+     "size": 330,
+     "color": "accent2",
+     "words": [
+      {
+       "t": "clear",
+       "at": 0.88
+      }
+     ],
+     "font": "Instrument Serif",
+     "italic": true,
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "id": "three",
+   "type": "stage",
+   "at": 5.04,
+   "dur": 3.54,
+   "purpose": "Three seconds are a line with three stops, then the camera arrives at the one question",
+   "from": "GUIDE-B 4+5",
+   "look": "chalk",
+   "theme": {
+    "accent": "#3D6BFF"
+   },
+   "blur": 0.2,
+   "camera": [
+    {
+     "t": 0,
+     "x": 540,
+     "y": 960,
+     "s": 1.05
+    },
+    {
+     "t": 1.35,
+     "x": 560,
+     "y": 960,
+     "s": 1,
+     "ease": "linear"
+    },
+    {
+     "t": 1.73,
+     "x": 1700,
+     "y": 960,
+     "ease": "out"
+    },
+    {
+     "t": 2.43,
+     "x": 1730,
+     "y": 960,
+     "ease": "linear"
+    },
+    {
+     "t": 2.77,
+     "x": 2850,
+     "y": 960,
+     "ease": "out"
+    },
+    {
+     "t": 3.54,
+     "x": 2870,
+     "y": 960,
+     "s": 1.03,
+     "ease": "linear"
+    }
+   ],
+   "items": [
+    {
+     "type": "cluster",
+     "x": 540,
+     "y": 640,
+     "align": "center",
+     "lines": [
+      {
+       "size": 110,
+       "words": [
+        {
+         "t": "the",
+         "at": 0
+        },
+        {
+         "t": "first",
+         "at": 0.33
+        }
+       ]
+      },
+      {
+       "role": "key",
+       "size": 250,
+       "color": "text",
+       "words": [
+        {
+         "t": "3 seconds",
+         "at": 0.55
+        }
+       ],
+       "font": "Instrument Serif",
+       "italic": true,
+       "weight": 400
+      }
+     ]
+    },
+    {
+     "type": "path",
+     "pts": [
+      [
+       150,
+       1080
+      ],
+      [
+       930,
+       1080
+      ]
+     ],
+     "w": 22,
+     "color": "accent",
+     "draw": [
+      0.5,
+      1.42
+     ],
+     "ease": "linear",
+     "tip": "dot"
+    },
+    {
+     "type": "dot",
+     "x": 230,
+     "y": 1080,
+     "r": 20,
+     "at": 0.55
+    },
+    {
+     "type": "dot",
+     "x": 540,
+     "y": 1080,
+     "r": 20,
+     "at": 0.83
+    },
+    {
+     "type": "dot",
+     "x": 850,
+     "y": 1080,
+     "r": 20,
+     "at": 1.11
+    },
+    {
+     "type": "path",
+     "pts": [
+      [
+       930,
+       1080
+      ],
+      [
+       1700,
+       1080
+      ],
+      [
+       2500,
+       1080
+      ]
+     ],
+     "w": 22,
+     "color": "accent",
+     "draw": [
+      1.37,
+      2.66
+     ],
+     "ease": "inOut"
+    },
+    {
+     "type": "cluster",
+     "x": 1700,
+     "y": 870,
+     "align": "center",
+     "lines": [
+      {
+       "size": 110,
+       "words": [
+        {
+         "t": "your",
+         "at": 1.47
+        },
+        {
+         "t": "viewer",
+         "at": 1.57
+        }
+       ]
+      },
+      {
+       "role": "key",
+       "size": 230,
+       "color": "text",
+       "words": [
+        {
+         "t": "asks",
+         "at": 1.75
+        }
+       ],
+       "font": "Instrument Serif",
+       "italic": true,
+       "weight": 400
+      }
+     ]
+    },
+    {
+     "type": "cluster",
+     "x": 2850,
+     "y": 940,
+     "align": "center",
+     "lines": [
+      {
+       "role": "key",
+       "size": 300,
+       "color": "accent",
+       "words": [
+        {
+         "t": "one",
+         "at": 0
+        }
+       ],
+       "font": "Instrument Serif",
+       "italic": true,
+       "weight": 400
+      },
+      {
+       "size": 130,
+       "words": [
+        {
+         "t": "thing",
+         "at": 0.36
+        }
+       ]
+      }
+     ],
+     "at": 2.61
+    }
+   ]
+  },
+  {
+   "id": "me",
+   "type": "cluster",
+   "at": 8.61,
+   "dur": 1.47,
+   "purpose": "The question, as big as it feels",
+   "from": "engine: cluster behind head",
+   "z": "back",
+   "x": 540,
+   "y": 235,
+   "align": "center",
+   "shadow": 0.3,
+   "lines": [
+    {
+     "size": 92,
+     "words": [
+      {
+       "t": "Is",
+       "at": 0
+      },
+      {
+       "t": "this",
+       "at": 0.34
+      }
+     ]
+    },
+    {
+     "role": "key",
+     "size": 310,
+     "color": "text",
+     "words": [
+      {
+       "t": "for",
+       "at": 0.68
+      },
+      {
+       "t": "me?",
+       "at": 0.9
+      }
+     ],
+     "font": "Instrument Serif",
+     "italic": true,
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "id": "jobs",
+   "type": "stage",
+   "at": 11.66,
+   "dur": 6.06,
+   "purpose": "Three jobs on one way: cut, enlarge, leave empty",
+   "from": "GUIDE-B 4",
+   "look": "paper",
+   "blur": 0.2,
+   "camera": [
+    {
+     "t": 0,
+     "x": 540,
+     "y": 900,
+     "s": 1.06
+    },
+    {
+     "t": 1.55,
+     "x": 540,
+     "y": 960,
+     "s": 1,
+     "ease": "out"
+    },
+    {
+     "t": 1.91,
+     "x": 540,
+     "y": 2500,
+     "ease": "out"
+    },
+    {
+     "t": 4.33,
+     "x": 540,
+     "y": 2530,
+     "ease": "linear"
+    },
+    {
+     "t": 4.73,
+     "x": 540,
+     "y": 4000,
+     "ease": "out"
+    },
+    {
+     "t": 6.06,
+     "x": 540,
+     "y": 4000,
+     "s": 1.02,
+     "ease": "linear"
+    }
+   ],
+   "items": [
+    {
+     "type": "cluster",
+     "x": 540,
+     "y": 760,
+     "align": "center",
+     "lines": [
+      {
+       "size": 120,
+       "words": [
+        {
+         "t": "cut",
+         "at": 0.25
+        },
+        {
+         "t": "the",
+         "at": 0.41
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "cluster",
+     "x": 540,
+     "y": 960,
+     "align": "center",
+     "lines": [
+      {
+       "role": "key",
+       "size": 290,
+       "color": "accent",
+       "words": [
+        {
+         "t": "pauses",
+         "at": 0
+        }
+       ],
+       "font": "Instrument Serif",
+       "italic": true,
+       "weight": 400
+      }
+     ],
+     "at": 0.67
+    },
+    {
+     "type": "path",
+     "pts": [
+      [
+       540,
+       1190
+      ],
+      [
+       540,
+       2130
+      ]
+     ],
+     "w": 24,
+     "draw": [
+      1.45,
+      1.87
+     ],
+     "ease": "inOut"
+    },
+    {
+     "type": "cluster",
+     "x": 540,
+     "y": 2270,
+     "align": "center",
+     "lines": [
+      {
+       "size": 120,
+       "words": [
+        {
+         "t": "put the",
+         "at": 0
+        }
+       ]
+      }
+     ],
+     "at": 1.75
+    },
+    {
+     "type": "cluster",
+     "x": 540,
+     "y": 2510,
+     "align": "center",
+     "lines": [
+      {
+       "role": "key",
+       "size": 500,
+       "color": "text",
+       "words": [
+        {
+         "t": "big",
+         "at": 0
+        }
+       ]
+      }
+     ],
+     "at": 2.11
+    },
+    {
+     "type": "cluster",
+     "x": 400,
+     "y": 2790,
+     "align": "center",
+     "lines": [
+      {
+       "size": 150,
+       "words": [
+        {
+         "t": "word",
+         "at": 0
+        }
+       ],
+       "font": "Instrument Serif",
+       "italic": true,
+       "weight": 400
+      }
+     ],
+     "at": 2.39
+    },
+    {
+     "type": "path",
+     "pts": [
+      [
+       540,
+       2950
+      ],
+      [
+       540,
+       3800
+      ]
+     ],
+     "w": 24,
+     "draw": [
+      4.15,
+      4.63
+     ],
+     "ease": "inOut"
+    },
+    {
+     "type": "cluster",
+     "x": 540,
+     "y": 4000,
+     "align": "center",
+     "lines": [
+      {
+       "size": 86,
+       "words": [
+        {
+         "t": "one quiet moment",
+         "at": 0
+        }
+       ],
+       "font": "Instrument Serif",
+       "italic": true,
+       "weight": 400
+      }
+     ],
+     "at": 4.78
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "type": "cluster",
+   "at": 17.75,
+   "dur": 2.19,
+   "purpose": "What good editing is not",
+   "from": "engine: cluster behind head",
+   "z": "back",
+   "x": 540,
+   "y": 235,
+   "align": "center",
+   "shadow": 0.3,
+   "lines": [
+    {
+     "size": 100,
+     "words": [
+      {
+       "t": "Good",
+       "at": 0
+      },
+      {
+       "t": "editing",
+       "at": 0.34
+      }
+     ]
+    },
+    {
+     "role": "key",
+     "size": 250,
+     "color": "text",
+     "words": [
+      {
+       "t": "isn’t",
+       "at": 0.66
+      },
+      {
+       "t": "more",
+       "at": 1.12
+      }
+     ],
+     "font": "Instrument Serif",
+     "italic": true,
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "id": "less",
+   "type": "stage",
+   "at": 19.94,
+   "dur": 2.22,
+   "purpose": "The answer: one figure, one line, two words",
+   "from": "GUIDE-B 7",
+   "look": "paper",
+   "blur": 0.2,
+   "camera": [
+    {
+     "t": 0,
+     "x": 540,
+     "y": 900,
+     "s": 1.1
+    },
+    {
+     "t": 0.45,
+     "x": 540,
+     "y": 960,
+     "s": 1,
+     "ease": "expoOut"
+    },
+    {
+     "t": 2.22,
+     "x": 540,
+     "y": 960,
+     "s": 1.04,
+     "ease": "linear"
+    }
+   ],
+   "items": [
+    {
+     "type": "path",
+     "pts": [
+      [
+       540,
+       -200
+      ],
+      [
+       540,
+       170
+      ]
+     ],
+     "w": 24,
+     "draw": [
+      0,
+      0.25
+     ],
+     "ease": "out"
+    },
+    {
+     "type": "ink",
+     "x": 540,
+     "y": 1960,
+     "w": 900,
+     "img": "img/ink.png",
+     "halo": "accent"
+    },
+    {
+     "type": "cluster",
+     "x": 540,
+     "y": 380,
+     "align": "center",
+     "lines": [
+      {
+       "size": 110,
+       "words": [
+        {
+         "t": "it’s",
+         "at": 0
+        }
+       ]
+      },
+      {
+       "role": "key",
+       "size": 300,
+       "color": "accent",
+       "words": [
+        {
+         "t": "less",
+         "at": 0.33
+        },
+        {
+         "t": "noise",
+         "at": 0.67
+        }
+       ],
+       "font": "Instrument Serif",
+       "italic": true,
+       "weight": 400
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "low0",
+   "type": "lowblur",
+   "at": 10.08,
+   "dur": 1.56,
+   "purpose": "Soft dark zone keeps the captions readable",
+   "from": "engine",
+   "h": 860,
+   "blur": 10,
+   "dark": 0.7
+  },
+  {
+   "id": "low1",
+   "type": "lowblur",
+   "at": 17.72,
+   "dur": 2.22,
+   "purpose": "Soft dark zone keeps the captions readable",
+   "from": "engine",
+   "h": 860,
+   "blur": 10,
+   "dark": 0.7
+  }
+ ],
+ "transitions": [],
+ "allowed_words": [],
+ "finish": {
+  "vignette": 0.2,
+  "grain": 0.05
+ },
+ "export": {
+  "crf": 16
+ },
+ "captions": {
+  "style": {
+   "mode": "mix",
+   "size": 82,
+   "y": 1430,
+   "maxWidth": 880
+  },
+  "chunks": [
+   {
+    "at": 10.12,
+    "end": 11.64,
+    "words": [
+     {
+      "w": "So",
+      "at": 10.12,
+      "end": 10.52
+     },
+     {
+      "w": "say",
+      "at": 10.46,
+      "end": 10.74
+     },
+     {
+      "w": "it",
+      "at": 10.68,
+      "end": 11.0
+     },
+     {
+      "w": "first",
+      "at": 10.94,
+      "end": 11.5,
+      "key": true
+     }
+    ]
+   }
+  ]
+ },
+ "audio": {
+  "voice": {
+   "lufs": -16,
+   "denoise": 0.6,
+   "room": 0
+  },
+  "sfx": [
+   {
+    "id": "cue01",
+    "kind": "kit:impact-heavy-firm",
+    "at": 1.73,
+    "purpose": "big word",
+    "event": "perfect perfect"
+   },
+   {
+    "id": "cue02",
+    "kind": "kit:impact-medium-soft",
+    "at": 4.13,
+    "purpose": "big word",
+    "event": "clear clear"
+   },
+   {
+    "id": "cue03",
+    "kind": "kit:whoosh-medium-soft",
+    "at": 5.04,
+    "purpose": "scene change",
+    "event": "three"
+   },
+   {
+    "id": "cue04",
+    "kind": "kit:writing-marker-draw",
+    "at": 5.54,
+    "purpose": "line is drawn",
+    "event": "three/path"
+   },
+   {
+    "id": "cue05",
+    "kind": "kit:whoosh-medium-soft",
+    "at": 6.504,
+    "purpose": "camera moves",
+    "event": "three camera 1.73"
+   },
+   {
+    "id": "cue06",
+    "kind": "kit:tone-ding-low",
+    "at": 6.79,
+    "purpose": "big word",
+    "event": "three/cluster asks"
+   },
+   {
+    "id": "cue07",
+    "kind": "kit:whoosh-fast-soft",
+    "at": 7.572,
+    "purpose": "camera moves",
+    "event": "three camera 2.77"
+   },
+   {
+    "id": "cue08",
+    "kind": "kit:impact-medium-soft",
+    "at": 9.29,
+    "purpose": "big word",
+    "event": "me for"
+   },
+   {
+    "id": "cue09",
+    "kind": "kit:whoosh-medium-soft",
+    "at": 11.66,
+    "purpose": "scene change",
+    "event": "jobs"
+   },
+   {
+    "id": "cue10",
+    "kind": "kit:impact-heavy-soft",
+    "at": 12.33,
+    "purpose": "big word",
+    "event": "jobs/cluster pauses"
+   },
+   {
+    "id": "cue11",
+    "kind": "kit:writing-marker-draw",
+    "at": 13.11,
+    "purpose": "line is drawn",
+    "event": "jobs/path"
+   },
+   {
+    "id": "cue12",
+    "kind": "kit:whoosh-medium-soft",
+    "at": 13.318,
+    "purpose": "camera moves",
+    "event": "jobs camera 1.91"
+   },
+   {
+    "id": "cue13",
+    "kind": "kit:tone-ding-low",
+    "at": 13.77,
+    "purpose": "big word",
+    "event": "jobs/cluster big"
+   },
+   {
+    "id": "cue14",
+    "kind": "kit:writing-marker-draw",
+    "at": 15.81,
+    "purpose": "line is drawn",
+    "event": "jobs/path"
+   },
+   {
+    "id": "cue15",
+    "kind": "kit:whoosh-medium-soft",
+    "at": 16.11,
+    "purpose": "camera moves",
+    "event": "jobs camera 4.73"
+   },
+   {
+    "id": "cue16",
+    "kind": "kit:impact-heavy-firm",
+    "at": 18.41,
+    "purpose": "big word",
+    "event": "good isn’t"
+   },
+   {
+    "id": "cue17",
+    "kind": "kit:whoosh-medium-soft",
+    "at": 19.94,
+    "purpose": "scene change",
+    "event": "less"
+   },
+   {
+    "id": "cue18",
+    "kind": "kit:impact-medium-soft",
+    "at": 20.27,
+    "purpose": "big word",
+    "event": "less/cluster less"
+   }
+  ],
+  "music": {
+   "mood": "calm",
+   "bpm": 84,
+   "seed": 7,
+   "under": 10,
+   "duck": 8,
+   "anchors": [
+    2.82,
+    5.04,
+    8.58,
+    11.64,
+    17.72,
+    19.94
+   ],
+   "sections": [
+    [
+     0,
+     2
+    ],
+    [
+     8.58,
+     1
+    ],
+    [
+     11.64,
+     3
+    ],
+    [
+     16.07,
+     0
+    ],
+    [
+     17.72,
+     1
+    ],
+    [
+     19.94,
+     2
+    ]
+   ],
+   "fade_out": 1.0
+  },
+  "master": {
+   "lufs": -14,
+   "tp": -1.5
+  }
+ }
+}

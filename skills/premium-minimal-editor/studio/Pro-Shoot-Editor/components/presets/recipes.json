@@ -1,0 +1,212 @@
+{
+ "_note": "Component settings fitted to measured reference moments. 'params' go straight into the timeline.",
+ "flash": {
+  "component": "transition flash",
+  "params": {
+   "dur": 0.75,
+   "amount": 0.6,
+   "curve": 3
+  },
+  "variants": [
+   {
+    "dur": 0.75,
+    "amount": 0.9
+   },
+   {
+    "dur": 0.75,
+    "amount": 0.6,
+    "curve": 3
+   },
+   {
+    "dur": 0.75,
+    "amount": 0.5,
+    "curve": 2.6
+   },
+   {
+    "dur": 0.7,
+    "amount": 0.7,
+    "curve": 3.6
+   }
+  ]
+ },
+ "zoomblur": {
+  "component": "transition zoomblur",
+  "params": {
+   "dur": 0.45,
+   "pre": 0.25,
+   "ease": "out",
+   "blur": 16
+  },
+  "variants": [
+   {
+    "dur": 0.4
+   },
+   {
+    "dur": 0.5,
+    "pre": 0.3,
+    "ease": "out"
+   },
+   {
+    "dur": 0.45,
+    "pre": 0.25,
+    "ease": "out",
+    "blur": 16
+   },
+   {
+    "dur": 0.6,
+    "pre": 0.22,
+    "ease": "out",
+    "blur": 22
+   }
+  ]
+ },
+ "whip": {
+  "component": "transition whip",
+  "params": {
+   "dur": 0.6,
+   "pre": 0.6,
+   "dir": "left"
+  },
+  "variants": [
+   {
+    "dur": 0.4,
+    "dir": "left"
+   },
+   {
+    "dur": 0.6,
+    "pre": 0.6,
+    "dir": "left",
+    "ease": "out"
+   },
+   {
+    "dur": 0.7,
+    "pre": 0.55,
+    "dir": "left",
+    "ease": "out"
+   },
+   {
+    "dur": 0.6,
+    "pre": 0.6,
+    "dir": "left"
+   }
+  ]
+ },
+ "card": {
+  "component": "video layout keys",
+  "params": {
+   "dur": 0.27,
+   "ease": "inOut"
+  },
+  "variants": [
+   {
+    "dur": 0.3,
+    "ease": "inOut"
+   },
+   {
+    "dur": 0.27,
+    "ease": "inOut"
+   }
+  ]
+ },
+ "leak": {
+  "component": "transition leak",
+  "params": {
+   "dur": 0.34,
+   "pre": 0.7,
+   "bounce": 0.45
+  },
+  "variants": [
+   {
+    "dur": 0.8
+   },
+   {
+    "dur": 0.4,
+    "pre": 0.75,
+    "bounce": 0.5
+   },
+   {
+    "dur": 0.34,
+    "pre": 0.7,
+    "bounce": 0.45
+   },
+   {
+    "dur": 0.3,
+    "pre": 0.8,
+    "bounce": 0.35
+   }
+  ]
+ },
+ "word": {
+  "component": "cluster word entry",
+  "params": {
+   "type": "blur-slide",
+   "frames": 7,
+   "dx": 80,
+   "dy": 0,
+   "blur": 26,
+   "ease": "out"
+  },
+  "variants": [
+   {
+    "type": "blur-slide",
+    "frames": 5,
+    "dx": 60,
+    "dy": 0,
+    "blur": 14
+   },
+   {
+    "type": "blur-slide",
+    "frames": 5,
+    "dx": 60,
+    "dy": 0,
+    "blur": 20,
+    "ease": "out"
+   },
+   {
+    "type": "blur-slide",
+    "frames": 7,
+    "dx": 80,
+    "dy": 0,
+    "blur": 26,
+    "ease": "out"
+   },
+   {
+    "type": "blur-slide",
+    "frames": 9,
+    "dx": 90,
+    "dy": 0,
+    "blur": 30,
+    "ease": "out"
+   }
+  ]
+ },
+ "pop": {
+  "component": "card pop",
+  "params": {
+   "type": "pop",
+   "frames": 11,
+   "overshoot": 1
+  },
+  "variants": [
+   {
+    "type": "pop",
+    "frames": 6
+   },
+   {
+    "type": "pop",
+    "frames": 8,
+    "overshoot": 1
+   },
+   {
+    "type": "pop",
+    "frames": 11,
+    "overshoot": 1
+   },
+   {
+    "type": "pop",
+    "frames": 14,
+    "overshoot": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "title": "Premium Minimal example",
+ "look": "Style: Premium Minimal.",
+ "note": "A made-up talk about editing, recorded with a drawn presenter.",
+ "beats": [
+  {
+   "from": 0,
+   "to": 2.8,
+   "src": 1,
+   "role": "hook",
+   "text": "Nobody stops for a perfect video.",
+   "pick": 1,
+   "options": [
+    {
+     "scene": "cluster behind head",
+     "name": "Claim behind the head",
+     "what": "'Nobody stops' small, 'perfect' huge behind the head",
+     "why": "The topic is readable in the first frame"
+    },
+    {
+     "scene": "face",
+     "name": "Speaker only",
+     "what": "The sentence only in the captions",
+     "why": "Calm, the voice leads"
+    }
+   ]
+  },
+  {
+   "from": 2.8,
+   "to": 5.04,
+   "src": 4.4,
+   "role": "describe",
+   "text": "They stop for a clear one.",
+   "pick": 1,
+   "options": [
+    {
+     "scene": "cluster behind head",
+     "name": "Turn behind the head",
+     "what": "'clear' in blue, at the same place as 'perfect'",
+     "why": "Same place, new word: the contrast is clear"
+    },
+    {
+     "scene": "stage paper: ink + text",
+     "name": "Paper with a figure",
+     "what": "Ink figure, 'clear' above it",
+     "why": "Stronger, but the face goes away early"
+    }
+   ]
+  },
+  {
+   "from": 5.04,
+   "to": 8.58,
+   "src": 8,
+   "role": "announce",
+   "text": "In the first three seconds, your viewer asks only one thing.",
+   "pick": 2,
+   "options": [
+    {
+     "scene": "face",
+     "name": "Speaker only",
+     "what": "Small punch-in on 'three'",
+     "why": "Calm, the voice leads"
+    },
+    {
+     "scene": "stage cloth: zigzag line",
+     "name": "Line with three stops",
+     "what": "Three dots light up on a line, then the camera travels to 'one thing'",
+     "why": "Time becomes visible"
+    },
+    {
+     "scene": "stage chalk: graph",
+     "name": "Chalk graph",
+     "what": "A curve falls while the seconds run",
+     "why": "Good when there are real numbers"
+    }
+   ]
+  },
+  {
+   "from": 8.58,
+   "to": 10.08,
+   "src": 10.8,
+   "role": "problem",
+   "text": "Is this for me?",
+   "pick": 1,
+   "options": [
+    {
+     "scene": "cluster behind head",
+     "name": "Question behind the head",
+     "what": "'for me?' very big in italics",
+     "why": "Back to the face, eye contact"
+    },
+    {
+     "scene": "stage cloth: quote",
+     "name": "Quote on blue cloth",
+     "what": "The question between big quote marks",
+     "why": "Strong, but a third world in five seconds"
+    }
+   ]
+  },
+  {
+   "from": 10.08,
+   "to": 11.64,
+   "src": 12.9,
+   "role": "cta",
+   "text": "So say it first.",
+   "pick": 1,
+   "options": [
+    {
+     "scene": "face",
+     "name": "Speaker only",
+     "what": "Punch-in on 'first', quiet caption",
+     "why": "One rest before the big scene"
+    },
+    {
+     "scene": "stage cloth: quote",
+     "name": "Quote on blue cloth",
+     "what": "'say it first' between big quote marks",
+     "why": "Stronger, but no rest before the big scene"
+    }
+   ]
+  },
+  {
+   "from": 11.64,
+   "to": 13.3,
+   "src": 15,
+   "role": "list",
+   "text": "Then cut the pauses,",
+   "pick": 1,
+   "options": [
+    {
+     "scene": "stage paper: line + words",
+     "name": "Paper world, stop 1",
+     "what": "'pauses' in blue italics, a thick line starts below it",
+     "why": "One world for all three jobs"
+    },
+    {
+     "scene": "stage paper: photo print",
+     "name": "Torn photo",
+     "what": "A printed photo with tape, the word above it",
+     "why": "More like a diary"
+    }
+   ]
+  },
+  {
+   "from": 13.3,
+   "to": 16,
+   "src": 17.5,
+   "role": "list",
+   "text": "put the big word on the screen,",
+   "pick": 1,
+   "options": [
+    {
+     "scene": "stage paper: line + words",
+     "name": "Paper world, stop 2",
+     "what": "The line leads down to 'big', half the screen high",
+     "why": "The word shows what it says"
+    },
+    {
+     "scene": "stage paper: photo print",
+     "name": "Printed photo",
+     "what": "A printed picture of a screen with 'big' as its title",
+     "why": "Calmer, one thing to look at"
+    }
+   ]
+  },
+  {
+   "from": 16,
+   "to": 17.7,
+   "src": 20,
+   "role": "list",
+   "text": "and leave one quiet moment.",
+   "pick": 1,
+   "options": [
+    {
+     "scene": "stage paper: line + words",
+     "name": "Paper world, stop 3",
+     "what": "A tiny line of text in an empty page",
+     "why": "The quiet moment is really quiet"
+    },
+    {
+     "scene": "face",
+     "name": "Speaker only",
+     "what": "Nothing moves",
+     "why": "Calm, the voice leads"
+    }
+   ]
+  },
+  {
+   "from": 17.7,
+   "to": 19.9,
+   "src": 22,
+   "role": "describe",
+   "text": "Good editing isn't more effects.",
+   "pick": 1,
+   "options": [
+    {
+     "scene": "cluster behind head",
+     "name": "Behind the head",
+     "what": "'isn't more' in italics, 'effects' in the caption",
+     "why": "Face for the turn"
+    },
+    {
+     "scene": "stage chalk: spiral + dots ink",
+     "name": "Spiral",
+     "what": "Effects turn in circles",
+     "why": "Shows the problem as a picture"
+    }
+   ]
+  },
+  {
+   "from": 19.9,
+   "to": 22.2,
+   "src": 25,
+   "role": "cta",
+   "text": "It's less noise.",
+   "pick": 1,
+   "options": [
+    {
+     "scene": "stage paper: ink + text",
+     "name": "Paper with an ink figure",
+     "what": "'less noise' above a dotted ink figure with a blue ring",
+     "why": "Calm last picture that people remember"
+    },
+    {
+     "scene": "end card",
+     "name": "End card",
+     "what": "'Less noise' and one action",
+     "why": "When there is a real call to action"
+    }
+   ]
+  }
+ ],
+ "assets": []
+}

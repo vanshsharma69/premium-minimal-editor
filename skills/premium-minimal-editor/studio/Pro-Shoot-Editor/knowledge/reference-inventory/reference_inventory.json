@@ -1,0 +1,43 @@
+{
+ "references": [
+  {
+   "id": "REF-001",
+   "filename": "ref_01_premium-minimal.mp4",
+   "path": "ref_01_premium-minimal.mp4",
+   "sha256": "38d00df6fedb990ea0092141e97e1bd8f20a0e53189032140bf442f6797d5dc4",
+   "bytes": 1511257,
+   "duration": 22.167,
+   "width": 540,
+   "height": 960,
+   "aspect": "0.5625",
+   "fps": 30.0,
+   "frame_count": 665,
+   "first_pts": 0.0,
+   "last_pts": 22.133333,
+   "variable_frame_rate": false,
+   "video_codec": "h264",
+   "pix_fmt": "yuv420p",
+   "colour": {
+    "space": "bt709",
+    "transfer": "bt709",
+    "primaries": "bt709",
+    "range": "tv",
+    "hdr": false
+   },
+   "video_kbps": 439,
+   "audio_codec": "aac",
+   "audio_channels": 2,
+   "audio_rate": 48000,
+   "duplicates": [],
+   "status": "discovered",
+   "present": true
+  }
+ ],
+ "summary": {
+  "files": 1,
+  "unique": 1,
+  "duplicates": 0,
+  "total_seconds": 22.17,
+  "total_frames": 665
+ }
+}

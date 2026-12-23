@@ -1,0 +1,43 @@
+name: same result on a new computer
+on:
+  push:
+    branches: [main]
+    paths: ["skills/**", ".github/workflows/**"]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  studio:
+    runs-on: windows-latest
+    timeout-minutes: 90
+    defaults:
+      run: {shell: bash}
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/setup-node@v4
+        with: {node-version: "22"}
+      - name: FFmpeg
+        run: choco install ffmpeg-full -y --no-progress || choco install ffmpeg -y --no-progress
+      - name: Set up the studio
+        run: python skills/premium-minimal-editor/scripts/setup_studio.py ../studio --install --sounds
+      - name: Engine and rules
+        run: |
+          cd ../studio
+          .venv/Scripts/python -c "import os; p = os.environ['PSE_CACHE'].split(os.sep); print(p); assert p[-2:] == ['studio', 'cache']"
+          .venv/Scripts/python Pro-Shoot-Editor/validation/engine_test.py
+          .venv/Scripts/python Pro-Shoot-Editor/validation/rules_test.py
+      - name: Draw frames of the example and compare them with ours
+        run: |
+          cd ../studio
+          .venv/Scripts/python Pro-Shoot-Editor/validation/same_result.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: frames
+          path: "../studio/Pro-Shoot-Editor/validation/same_result/"
+          retention-days: 14

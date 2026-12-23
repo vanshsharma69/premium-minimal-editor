@@ -1,0 +1,24 @@
+{
+ "id": "example-premium-minimal",
+ "source": "raw.mp4",
+ "sha256": "84fe1bf9f0db67fe45587e077a33abff1989338a4a72725188ab7c2eef931ffc",
+ "status": "inspected",
+ "demo": true,
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 27.681,
+  "video_codec": "h264",
+  "pix_fmt": "yuv420p",
+  "transfer": "bt709",
+  "primaries": "bt709",
+  "bit_rate": 710788,
+  "rotation": 0,
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 1
+  }
+ }
+}

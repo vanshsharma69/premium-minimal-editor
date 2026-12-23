@@ -1,0 +1,190 @@
+{
+ "_note": "What each scene is for. key = picture in components/lookbook. kind: face (speaker stays full), over (graphics on the speaker), full (full-screen scene).",
+ "stage paper: ink + text": {
+  "kind": "full",
+  "title": "Ink figure on paper",
+  "when": "a person, role or feeling is described",
+  "avoid": "no clean photo of the person or thing",
+  "seconds": [
+   1.5,
+   3
+  ],
+  "from": "GUIDE-B 7"
+ },
+ "stage paper: line + words": {
+  "kind": "full",
+  "title": "Line leads to the words",
+  "when": "hook or turning point: 'the next step', 'but here is the problem'",
+  "avoid": "more than 5 words",
+  "seconds": [
+   1.2,
+   2.5
+  ],
+  "from": "GUIDE-B 4"
+ },
+ "stage chalk: graph": {
+  "kind": "full",
+  "title": "Glowing growth line",
+  "when": "something rises, falls, gets better step by step",
+  "avoid": "real numbers that nobody said: use it without values",
+  "seconds": [
+   2,
+   4
+  ],
+  "from": "GUIDE-B 10"
+ },
+ "stage cloth: quote": {
+  "kind": "full",
+  "title": "Quote on blue",
+  "when": "a sentence worth remembering, or somebody's words",
+  "avoid": "more than once per video",
+  "seconds": [
+   2,
+   3.5
+  ],
+  "from": "GUIDE-B 6"
+ },
+ "stage chalk: spiral + dots ink": {
+  "kind": "full",
+  "title": "Spiral that draws itself",
+  "when": "confusion, overthinking, a habit loop",
+  "avoid": "happy points",
+  "seconds": [
+   1.2,
+   2.5
+  ],
+  "from": "GUIDE-B 7"
+ },
+ "stage photo (painting look)": {
+  "kind": "full",
+  "title": "Painting or photo with text",
+  "when": "a mood, a place, history, a big idea",
+  "avoid": "pictures without a stated licence",
+  "seconds": [
+   1.5,
+   3
+  ],
+  "from": "GUIDE-B 2+3"
+ },
+ "stage paper: photo print": {
+  "kind": "full",
+  "title": "Printed photo with title",
+  "when": "a real object, place, document or product is named",
+  "avoid": "low-quality pictures",
+  "seconds": [
+   1.2,
+   2.5
+  ],
+  "from": "GUIDE-B 9"
+ },
+ "stage sky: halo + ink": {
+  "kind": "full",
+  "title": "Figure with a circle of ideas",
+  "when": "one person or thing with 2-5 properties named one after another",
+  "avoid": "labels nobody says",
+  "seconds": [
+   2,
+   4
+  ],
+  "from": "GUIDE-B 7"
+ },
+ "stage cloth: zigzag line": {
+  "kind": "full",
+  "title": "Path with stops",
+  "when": "a process or journey with 2-5 stops",
+  "avoid": "a single point",
+  "seconds": [
+   2.5,
+   5
+  ],
+  "from": "GUIDE-B 5"
+ },
+ "surface on b-roll": {
+  "kind": "full",
+  "title": "Stock clip with paper texture",
+  "when": "any b-roll or stock clip: it looks shot for this video",
+  "avoid": "showing a product that must stay crisp",
+  "seconds": [
+   1,
+   3
+  ],
+  "from": "GUIDE-B 2"
+ },
+ "cluster front + shade": {
+  "kind": "over",
+  "title": "Big number or word block",
+  "when": "a number or key phrase is said",
+  "avoid": "covering the face",
+  "seconds": [
+   1,
+   2.5
+  ],
+  "from": "engine"
+ },
+ "cluster behind head": {
+  "kind": "over",
+  "title": "Huge word behind the speaker",
+  "when": "the hook or the one word that matters",
+  "avoid": "no space above the head",
+  "seconds": [
+   1,
+   2.5
+  ],
+  "from": "engine"
+ },
+ "window dark": {
+  "kind": "over",
+  "title": "App window with rows",
+  "when": "software, data, a to-do list",
+  "avoid": "pretending it is a real app",
+  "seconds": [
+   1.5,
+   3.5
+  ],
+  "from": "engine"
+ },
+ "footage as card": {
+  "kind": "over",
+  "title": "Speaker becomes a card",
+  "when": "text needs the space, change of rhythm",
+  "avoid": "more than 3 times",
+  "seconds": [
+   1.5,
+   3
+  ],
+  "from": "engine"
+ },
+ "cut-out on paper": {
+  "kind": "over",
+  "title": "Speaker cut out on a plain colour",
+  "when": "a statement or a quote by the speaker",
+  "avoid": "hair with a poor cut-out",
+  "seconds": [
+   1,
+   2.5
+  ],
+  "from": "engine"
+ },
+ "end card": {
+  "kind": "full",
+  "title": "End card",
+  "when": "last 1.5-3 s with one action",
+  "avoid": "two actions",
+  "seconds": [
+   1.5,
+   3
+  ],
+  "from": "engine"
+ },
+ "end card clear": {
+  "kind": "over",
+  "title": "End line over the speaker",
+  "when": "the speaker says the call to action",
+  "avoid": "covering the face",
+  "seconds": [
+   1.5,
+   3
+  ],
+  "from": "engine"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "name": "premium-minimal-editor",
+ "owner": {
+  "name": "vanshsharma69",
+  "url": "https://github.com/vanshsharma69"
+ },
+ "description": "Premium Minimal Editor: a Claude skill for calm, expensive-looking reels",
+ "plugins": [
+  {
+   "name": "premium-minimal-editor",
+   "source": "./",
+   "description": "Claude skill: edits raw talking-head videos in the Premium Minimal style. White paper, chalkboard and blue scenes, few big words, one guiding line. For business and personal brands. Runs on your PC."
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+# Installed by setup_studio.py. torch comes first, from download.pytorch.org (CUDA 12.6 or CPU build).
+faster-whisper==1.2.1
+ctranslate2==4.9.0
+numpy==2.5.4
+scipy==1.18.1
+soundfile==0.14.0
+pyloudnorm==0.2.0
+noisereduce==3.0.3
+librosa==1.0.1
+opencv-python==5.1.0.95
+pillow==11.3.0

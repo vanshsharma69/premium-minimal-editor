@@ -1,0 +1,25 @@
+{
+ "name": "premium-minimal-editor",
+ "version": "1.2.1",
+ "description": "Claude skill: edits raw talking-head videos in the Premium Minimal style. White paper, chalkboard and blue scenes, few big words, one guiding line. For business and personal brands. Runs on your PC.",
+ "author": {
+  "name": "vanshsharma69",
+  "url": "https://github.com/vanshsharma69"
+ },
+ "repository": "https://github.com/vanshsharma69/premium-minimal-editor",
+ "license": "MIT",
+ "keywords": [
+  "video-editing",
+  "reels",
+  "shorts",
+  "talking-head",
+  "captions",
+  "minimal",
+  "motion-graphics",
+  "remotion",
+  "ffmpeg",
+  "claude",
+  "claude-code",
+  "claude-skill"
+ ]
+}

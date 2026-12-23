@@ -1,0 +1,107 @@
+{
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 27.681,
+  "video_codec": "h264",
+  "pix_fmt": "yuv420p",
+  "transfer": "bt709",
+  "primaries": "bt709",
+  "bit_rate": 710788,
+  "rotation": 0,
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 1
+  }
+ },
+ "orientation": "vertical",
+ "language": "en",
+ "words": 55,
+ "words_per_minute": 119,
+ "speech_share": 0.65,
+ "pauses_over_350ms": [
+  [
+   3.14,
+   0.69
+  ],
+  [
+   5.81,
+   1.23
+  ],
+  [
+   10.34,
+   0.59
+  ],
+  [
+   12.19,
+   1.0
+  ],
+  [
+   14.51,
+   1.17
+  ],
+  [
+   16.78,
+   0.64
+  ],
+  [
+   19.1,
+   0.6
+  ],
+  [
+   21.52,
+   1.27
+  ],
+  [
+   24.77,
+   0.66
+  ]
+ ],
+ "sound": {
+  "lufs": -22.2,
+  "loudness_range": 3.5,
+  "true_peak_db": -5.8
+ },
+ "colour": {
+  "black": 15.63720703125,
+  "p10": 20.123291015625,
+  "mid": 34.06982421875,
+  "p90": 92.61474609375,
+  "white": 94.03076171875,
+  "chroma": 18.387758255004883,
+  "near_grey_ab": [
+   0.046875,
+   6.25
+  ],
+  "skin": {
+   "L": 65.643310546875,
+   "a": 14.578125,
+   "b": 25.90625,
+   "hue": 60.63240051269531,
+   "chroma": 29.726343154907227
+  }
+ },
+ "colour_suggestion": {
+  "temp": -0.6968812817883183,
+  "tint": 1.1744368929922047,
+  "black_in": 15.63720703125,
+  "white_in": 94.03076171875,
+  "face_L": 65.643310546875
+ },
+ "face": {
+  "share": 1.0,
+  "x": 0.348,
+  "y": 0.278,
+  "w": 0.302,
+  "h": 0.217,
+  "head_room": 0.202
+ },
+ "movement": {
+  "camera_px_per_step": 0.38,
+  "big_changes": []
+ },
+ "background_detail": 9.4,
+ "text_seen_in_picture": []
+}
