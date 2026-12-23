@@ -24,20 +24,20 @@ jobs:
       - name: FFmpeg
         run: choco install ffmpeg-full -y --no-progress || choco install ffmpeg -y --no-progress
       - name: Set up the studio
-        run: python skills/premium-minimal-editor/scripts/setup_studio.py ../studio --install --sounds
+        run: python skills/premium-minimal-editor/scripts/setup_studio.py C:/studio --install --sounds
       - name: Engine and rules
         run: |
-          cd ../studio
+          cd C:/studio
           .venv/Scripts/python -c "import os; p = os.environ['PSE_CACHE'].split(os.sep); print(p); assert p[-2:] == ['studio', 'cache']"
           .venv/Scripts/python Pro-Shoot-Editor/validation/engine_test.py
           .venv/Scripts/python Pro-Shoot-Editor/validation/rules_test.py
       - name: Draw frames of the example and compare them with ours
         run: |
-          cd ../studio
+          cd C:/studio
           .venv/Scripts/python Pro-Shoot-Editor/validation/same_result.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: frames
-          path: "../studio/Pro-Shoot-Editor/validation/same_result/"
+          path: "C:/studio/Pro-Shoot-Editor/validation/same_result/"
           retention-days: 14
